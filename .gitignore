@@ -1,0 +1,7 @@
+/build*/
+/.qt/
+/.qtc_clangd/
+*.user
+*.sqlite
+*.sqlite-*
+.DS_Store
