@@ -14,7 +14,7 @@ int main(int argc,char **argv) {
     app.setStyle("Fusion"); QPalette palette; palette.setColor(QPalette::Window,Qt::white); palette.setColor(QPalette::WindowText,QColor("#172b4d"));
     palette.setColor(QPalette::Base,Qt::white); palette.setColor(QPalette::AlternateBase,QColor("#f7f9fc")); palette.setColor(QPalette::Text,QColor("#172b4d"));
     palette.setColor(QPalette::Button,QColor("#f0f3f8")); palette.setColor(QPalette::ButtonText,QColor("#172b4d")); palette.setColor(QPalette::Highlight,QColor("#dae7ff")); palette.setColor(QPalette::HighlightedText,QColor("#172b4d")); app.setPalette(palette);
-    QCommandLineParser parser; parser.setApplicationDescription(QStringLiteral("Редактор фигур и связей — C++ / Qt / SQLite")); parser.addHelpOption(); parser.addVersionOption();
+    QCommandLineParser parser; parser.setApplicationDescription(QStringLiteral("Редактор фигур и связей (C++ / Qt / SQLite)")); parser.addHelpOption(); parser.addVersionOption();
     parser.addOption({"database",QStringLiteral("Путь к SQLite (по умолчанию каталог данных приложения)"),"path"});
     parser.addOption({"demo",QStringLiteral("Заполнить пустую базу демонстрационными фигурами")});
     parser.addOption({"screenshot",QStringLiteral("Сохранить снимок окна и завершить работу"),"path"}); parser.process(app);

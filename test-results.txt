@@ -6,10 +6,10 @@ PASS   : LabTest::filteringDoesNotDelete()
 PASS   : LabTest::filterValidation()
 PASS   : LabTest::delegateThresholds()
 PASS   : LabTest::edgeFollowsMovement()
-QWARN  : LabTest::guiWorkflow() qt.qpa.fonts: Populating font family aliases took 76 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+QWARN  : LabTest::guiWorkflow() qt.qpa.fonts: Populating font family aliases took 73 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
 QWARN  : LabTest::guiWorkflow() This plugin does not support propagateSizeHints()
 QWARN  : LabTest::guiWorkflow() This plugin does not support propagateSizeHints()
 PASS   : LabTest::guiWorkflow()
 PASS   : LabTest::cleanupTestCase()
-Totals: 8 passed, 0 failed, 0 skipped, 0 blacklisted, 527ms
+Totals: 8 passed, 0 failed, 0 skipped, 0 blacklisted, 354ms
 ********* Finished testing of LabTest *********

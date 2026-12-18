@@ -8,7 +8,7 @@
 #include <algorithm>
 
 MainWindow::MainWindow(Database &database) : db_(database) {
-    setWindowTitle(QStringLiteral("ShapeLab — фигуры и связи")); resize(1280,850);
+    setWindowTitle(QStringLiteral("ShapeLab: фигуры и связи")); resize(1280,850);
     buildUi(); reload();
 }
 void MainWindow::buildUi() {
@@ -35,7 +35,7 @@ void MainWindow::buildUi() {
     remove_=new QPushButton(QStringLiteral("Удалить выделенные")); remove_->setObjectName("removeShapes"); actionLayout->addWidget(remove_);
     connect(link_,&QPushButton::clicked,this,&MainWindow::linkShapes);
     connect(remove_,&QPushButton::clicked,this,&MainWindow::removeShapes); controls->addWidget(actions);
-    auto *hint=new QLabel(QStringLiteral("Перетаскивайте фигуры мышью.\nCtrl (⌘ на Mac) + щелчок — выбрать несколько.\nМожно выделять рамкой.\n\nСвязи следуют за фигурами.\nИзменения сохраняются сразу."));
+    auto *hint=new QLabel(QStringLiteral("Перетаскивайте фигуры мышью.\nНесколько фигур: Ctrl/⌘ + щелчок.\nМожно выделять рамкой.\n\nСвязи следуют за фигурами.\nИзменения сохраняются сразу."));
     hint->setWordWrap(true); hint->setObjectName("hint"); controls->addWidget(hint); controls->addStretch();
     panel->setMinimumWidth(255); panel->setMaximumWidth(330); split->addWidget(panel);
     auto *vertical=new QSplitter(Qt::Vertical); split->addWidget(vertical); split->setStretchFactor(1,1);
