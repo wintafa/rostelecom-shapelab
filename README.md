@@ -70,7 +70,3 @@ ctest --test-dir build --output-on-failure
 ```
 
 Параметр `--demo` добавляет шесть фигур и пять связей, если база пустая. Параметр `--database` позволяет выбрать другой файл базы. Остальные параметры доступны через `--help`.
-
-## Пример по теме
-
-[Редактор фигур на Qt](https://github.com/polytechMatobes/lab_Rostelecom_OOP)
